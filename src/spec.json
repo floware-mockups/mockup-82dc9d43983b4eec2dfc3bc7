@@ -1,0 +1,311 @@
+{
+  "title": "Agenda degli eventi culturali",
+  "description": "Calendario di incontri e laboratori della biblioteca con iscrizioni e disponibilità aggiornate.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "agenda-eventi",
+      "title": "Eventi in programma",
+      "description": "Consulta gli appuntamenti culturali e verifica i posti disponibili.",
+      "metrics": [
+        {
+          "label": "Eventi in calendario",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "46"
+        },
+        {
+          "label": "Iscrizioni ricevute",
+          "value": "29"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Categoria",
+        "Luogo",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "12/06/2026",
+          "17:00",
+          "Racconti di Lumo",
+          "Letture",
+          "Sala Nubi",
+          "8"
+        ],
+        [
+          "13/06/2026",
+          "10:30",
+          "Laboratorio di carta Vela",
+          "Laboratorio",
+          "Sala Loto",
+          "4"
+        ],
+        [
+          "14/06/2026",
+          "16:00",
+          "Storie in giardino",
+          "Letture",
+          "Corte delle Foglie",
+          "12"
+        ],
+        [
+          "16/06/2026",
+          "18:00",
+          "Incontro con Nubi",
+          "Incontro",
+          "Sala Nubi",
+          "6"
+        ],
+        [
+          "17/06/2026",
+          "15:30",
+          "Segni e colori",
+          "Laboratorio",
+          "Sala Loto",
+          "3"
+        ],
+        [
+          "18/06/2026",
+          "17:30",
+          "Circolo delle pagine",
+          "Gruppo di lettura",
+          "Sala Nubi",
+          "5"
+        ],
+        [
+          "20/06/2026",
+          "11:00",
+          "Fiabe in famiglia",
+          "Letture",
+          "Corte delle Foglie",
+          "6"
+        ],
+        [
+          "21/06/2026",
+          "16:30",
+          "Piccoli libri illustrati",
+          "Laboratorio",
+          "Sala Loto",
+          "2"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Categoria",
+        "Luogo",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "iscrizioni-eventi",
+      "title": "Iscrizioni ricevute",
+      "description": "Elenco delle prenotazioni associate agli eventi in programma.",
+      "metrics": [
+        {
+          "label": "Iscrizioni",
+          "value": "29"
+        },
+        {
+          "label": "Confermate",
+          "value": "24"
+        },
+        {
+          "label": "In attesa",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Partecipante",
+        "Numero posti",
+        "Stato iscrizione"
+      ],
+      "rows": [
+        [
+          "12/06/2026",
+          "17:00",
+          "Racconti di Lumo",
+          "Vela Neri",
+          "1",
+          "Confermata"
+        ],
+        [
+          "13/06/2026",
+          "10:30",
+          "Laboratorio di carta Vela",
+          "Nubi Rosi",
+          "2",
+          "Confermata"
+        ],
+        [
+          "14/06/2026",
+          "16:00",
+          "Storie in giardino",
+          "Loto Meli",
+          "1",
+          "In attesa"
+        ],
+        [
+          "16/06/2026",
+          "18:00",
+          "Incontro con Nubi",
+          "Lumo Sali",
+          "1",
+          "Confermata"
+        ],
+        [
+          "17/06/2026",
+          "15:30",
+          "Segni e colori",
+          "Vela Rami",
+          "2",
+          "Confermata"
+        ],
+        [
+          "18/06/2026",
+          "17:30",
+          "Circolo delle pagine",
+          "Nubi Teli",
+          "1",
+          "In attesa"
+        ],
+        [
+          "20/06/2026",
+          "11:00",
+          "Fiabe in famiglia",
+          "Loto Vani",
+          "3",
+          "Confermata"
+        ],
+        [
+          "21/06/2026",
+          "16:30",
+          "Piccoli libri illustrati",
+          "Meli Nori",
+          "1",
+          "In attesa"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Partecipante",
+        "Numero posti",
+        "Stato iscrizione"
+      ]
+    },
+    {
+      "id": "disponibilita-sale",
+      "title": "Disponibilità delle sale",
+      "description": "Riepilogo della capienza e dei posti ancora prenotabili per ciascun appuntamento.",
+      "metrics": [
+        {
+          "label": "Sale utilizzate",
+          "value": "3"
+        },
+        {
+          "label": "Posti prenotati",
+          "value": "29"
+        },
+        {
+          "label": "Posti liberi",
+          "value": "46"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Luogo",
+        "Capienza",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "12/06/2026",
+          "17:00",
+          "Racconti di Lumo",
+          "Sala Nubi",
+          "14",
+          "8"
+        ],
+        [
+          "13/06/2026",
+          "10:30",
+          "Laboratorio di carta Vela",
+          "Sala Loto",
+          "12",
+          "4"
+        ],
+        [
+          "14/06/2026",
+          "16:00",
+          "Storie in giardino",
+          "Corte delle Foglie",
+          "18",
+          "12"
+        ],
+        [
+          "16/06/2026",
+          "18:00",
+          "Incontro con Nubi",
+          "Sala Nubi",
+          "14",
+          "6"
+        ],
+        [
+          "17/06/2026",
+          "15:30",
+          "Segni e colori",
+          "Sala Loto",
+          "12",
+          "3"
+        ],
+        [
+          "18/06/2026",
+          "17:30",
+          "Circolo delle pagine",
+          "Sala Nubi",
+          "14",
+          "5"
+        ],
+        [
+          "20/06/2026",
+          "11:00",
+          "Fiabe in famiglia",
+          "Corte delle Foglie",
+          "18",
+          "6"
+        ],
+        [
+          "21/06/2026",
+          "16:30",
+          "Piccoli libri illustrati",
+          "Sala Loto",
+          "12",
+          "2"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Luogo",
+        "Capienza",
+        "Posti disponibili"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
